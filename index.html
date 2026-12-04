@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airway Clinic - Airway Dentistry & Sleep Optimization</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Cormorant Garamond', 'serif'],
+                        'sans': ['Inter', 'sans-serif']
+                    },
+                    colors: {
+                        'cream': '#F7F3E9',
+                        'ivory': '#FEFCF7',
+                        'warm-white': '#FEFCF7',
+                        'sage': '#8B9A7B',
+                        'olive': '#6B7C5A',
+                        'forest': '#4A5D3A',
+                        'brass': '#B8956A',
+                        'tan': '#D4B896',
+                        'warm-gray': '#8B7D6B'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #F7F3E9 0%, #FEFCF7 50%, #F7F3E9 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .testimonial-card {
+            background: linear-gradient(135deg, #FEFCF7 0%, #F7F3E9 100%);
+        }
+    </style>
+</head>
+<body class="font-sans bg-cream text-warm-gray">
+    <!-- Navigation -->
+    <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-sage/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-serif font-bold text-forest">Airway Clinic</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#services" class="text-warm-gray hover:text-forest transition-colors">Services</a>
+                    <a href="#team" class="text-warm-gray hover:text-forest transition-colors">Team</a>
+                    <a href="#testimonials" class="text-warm-gray hover:text-forest transition-colors">Testimonials</a>
+                    <a href="#contact" class="text-warm-gray hover:text-forest transition-colors">Contact</a>
+                </div>
+                <a href="https://airwayclinic.se" class="bg-forest text-white px-6 py-2 rounded-full hover:bg-brass transition-colors">
+                    Book Now
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-5xl lg:text-6xl font-serif font-bold text-forest mb-6 leading-tight">
+                        Gentle Airway & Sleep <span class="text-brass">Dentistry</span>
+                    </h2>
+                    <p class="text-xl text-warm-gray mb-8 leading-relaxed max-w-lg">
+                        Scandinavian-inspired airway dentistry focused on breathing, sleep, and facial development. 
+                        Our calm, minimal approach combines clinical excellence with genuine care.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="bg-forest text-white px-8 py-3 rounded-full font-medium hover:bg-brass transition-colors">
+                            Schedule Consultation
+                        </a>
+                        <a href="https://airwayclinic.se" class="border-2 border-forest text-forest px-8 py-3 rounded-full font-medium hover:bg-forest hover:text-white transition-colors">
+                            Visit Website
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=800&q=80" 
+                         alt="Smiling woman patient" 
+                         class="rounded-2xl shadow-2xl w-full h-auto object-cover">
+                    <div class="absolute -bottom-4 -right-4 bg-brass text-white px-4 py-2 rounded-lg text-sm font-medium">
+                        5.0 ★ Google Rating
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-serif font-bold text-forest mb-4">Our Specialties</h3>
+                <p class="text-xl text-warm-gray max-w-3xl mx-auto">
+                    Comprehensive airway-focused dental care addressing breathing, sleep, and facial development
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-hover bg-white p-8 rounded-2xl border border-sage/20">
+                    <div class="w-16 h-16 bg-forest/10 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-2xl">🌱</span>
+                    </div>
+                    <h4 class="text-2xl font-serif font-semibold text-forest mb-4">Growth Guidance</h4>
+                    <p class="text-warm-gray leading-relaxed">
+                        Early intervention for children to guide proper facial development and airway growth through gentle, non-invasive techniques.
+                    </p>
+                </div>
+                <div class="card-hover bg-white p-8 rounded-2xl border border-sage/20">
+                    <div class="w-16 h-16 bg-forest/10 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-2xl">💆</span>
+                    </div>
+                    <h4 class="text-2xl font-serif font-semibold text-forest mb-4">Myofunctional Therapy</h4>
+                    <p class="text-warm-gray leading-relaxed">
+                        Specialized exercises and treatments to improve oral muscle function, breathing patterns, and overall airway health.
+                    </p>
+                </div>
+                <div class="card-hover bg-white p-8 rounded-2xl border border-sage/20">
+                    <div class="w-16 h-16 bg-forest/10 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-2xl">😴</span>
+                    </div>
+                    <h4 class="text-2xl font-serif font-semibold text-forest mb-4">Airway & Sleep Optimization</h4>
+                    <p class="text-warm-gray leading-relaxed">
+                        Comprehensive assessment and treatment of sleep breathing disorders, snoring, and airway obstructions.
+                    </p>
+                </div>
+                <div class="card-hover bg-white p-8 rounded-2xl border border-sage/20">
+                    <div class="w-16 h-16 bg-forest/10 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-2xl">🔧</span>
+                    </div>
+                    <h4 class="text-2xl font-serif font-semibold text-forest mb-4">ALF (Advanced Light Function)</h4>
+                    <p class="text-warm-gray leading-relaxed">
+                        Gentle appliance therapy to expand arches and improve jaw development using light forces and natural growth patterns.
+                    </p>
+                </div>
+                <div class="card-hover bg-white p-8 rounded-2xl border border-sage/20">
+                    <div class="w-16 h-16 bg-forest/10 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-2xl">🦷</span>
+                    </div>
+                    <h4 class="text-2xl font-serif font-semibold text-forest mb-4">JFO (Joint Functional Orthopedics)</h4>
+                    <p class="text-warm-gray leading-relaxed">
+                        Comprehensive approach to TMJ disorders and jaw function, addressing both dental and joint health.
+                    </p>
+                </div>
+                <div class="card-hover bg-white p-8 rounded-2xl border border-sage/20">
+                    <div class="w-16 h-16 bg-forest/10 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-2xl">🦴</span>
+                    </div>
+                    <h4 class="text-2xl font-serif font-semibold text-forest mb-4">TMJ Treatment</h4>
+                    <p class="text-warm-gray leading-relaxed">
+                        Specialized care for temporomandibular joint disorders, providing relief from pain and dysfunction.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Approach Section -->
+    <section class="py-20 bg-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-4xl font-serif font-bold text-forest mb-6">Our Calm Approach</h3>
+                    <p class="text-lg text-warm-gray mb-6 leading-relaxed">
+                        We believe that true health comes from understanding the whole person, not just treating symptoms. 
+                        Our approach combines evidence-based clinical techniques with genuine care and attention to each patient's unique needs.
+                    </p>
+                    <p class="text-lg text-warm-gray mb-8 leading-relaxed">
+                        From our warm, welcoming environment to our comprehensive treatment plans, every aspect of our practice is designed to make you feel comfortable and confident in your care.
+                    </p>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-12 h-12 bg-brass rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold">✓</span>
+                        </div>
+                        <span class="text-warm-gray">Evidence-based treatments</span>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1600298881974-6be191ceeda?w=800&q=80" 
+                         alt="Dental clinic interior" 
+                         class="rounded-2xl shadow-2xl w-full h-auto object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-serif font-bold text-forest mb-4">Meet Our Team</h3>
+                <p class="text-xl text-warm-gray">Meet the dedicated professionals who make our clinic special</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="text-center">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80" 
+                         alt="Dr. Sia Hakimmaani" 
+                         class="w-64 h-64 rounded-full mx-auto mb-6 object-cover shadow-lg">
+                    <h4 class="text-2xl font-serif font-semibold text-forest mb-2">Dr. Sia Hakimmaani</h4>
+                    <p class="text-warm-gray mb-4">Lead Clinician</p>
+                    <p class="text-warm-gray leading-relaxed max-w-md mx-auto">
+                        With extensive training in airway dentistry and sleep optimization, Dr. Sia brings warmth and expertise to every consultation.
+                    </p>
+                </div>
+                <div class="text-center">
+                    <img src="https://images.unsplash.com/photo-1573496359142-2ef787553dbb?w=400&q=80" 
+                         alt="Jessica Gorlee" 
+                         class="w-64 h-64 rounded-full mx-auto mb-6 object-cover shadow-lg">
+                    <h4 class="text-2xl font-serif font-semibold text-forest mb-2">Jessica Gorlee</h4>
+                    <p class="text-warm-gray mb-4">OMFT Therapist</p>
+                    <p class="text-warm-gray leading-relaxed max-w-md mx-auto">
+                        Specialized in myofunctional therapy, Jessica helps patients achieve optimal oral function and breathing patterns.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-serif font-bold text-forest mb-4">Patient Testimonials</h3>
+                <p class="text-xl text-warm-gray">Real stories from patients who found relief and renewed confidence</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="testimonial-card p-8 rounded-2xl border border-sage/20">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-brass">
+                            ★★★★★
+                        </div>
+                    </div>
+                    <p class="text-warm-gray mb-6 italic leading-relaxed">
+                        "The gentle approach and comprehensive care made all the difference. I finally feel like I'm breathing properly again."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" 
+                             alt="Patient testimonial" 
+                             class="w-12 h-12 rounded-full mr-4 object-cover">
+                        <div>
+                            <p class="font-medium text-forest">Maria S.</p>
+                            <p class="text-warm-gray text-sm">Patient since 2023</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card p-8 rounded-2xl border border-sage/20">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-brass">
+                            ★★★★★
+                        </div>
+                    </div>
+                    <p class="text-warm-gray mb-6 italic leading-relaxed">
+                        "Dr. Sia took the time to understand my concerns and created a personalized treatment plan. The results have been life-changing."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" 
+                             alt="Patient testimonial" 
+                             class="w-12 h-12 rounded-full mr-4 object-cover">
+                        <div>
+                            <p class="font-medium text-forest">David L.</p>
+                            <p class="text-warm-gray text-sm">Patient since 2022</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card p-8 rounded-2xl border border-sage/20">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-brass">
+                            ★★★★★
+                        </div>
+                    </div>
+                    <p class="text-warm-gray mb-6 italic leading-relaxed">
+                        "The myofunctional therapy was incredibly effective. The team made me feel comfortable throughout the entire process."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&q=80" 
+                             alt="Patient testimonial" 
+                             class="w-12 h-12 rounded-full mr-4 object-cover">
+                        <div>
+                            <p class="font-medium text-forest">Emma R.</p>
+                            <p class="text-warm-gray text-sm">Patient since 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-serif font-bold text-forest mb-4">Investment in Your Health</h3>
+                <p class="text-xl text-warm-gray">Transparent pricing for comprehensive airway and sleep care</p>
+            </div>
+            <div class="bg-cream p-8 rounded-2xl border border-sage/20">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="text-center">
+                        <h4 class="text-2xl font-serif font-semibold text-forest mb-4">Child Myofunctional Therapy</h4>
+                        <p class="text-4xl font-serif font-bold text-brass mb-2">25,000</p>
+                        <p class="text-warm-gray mb-6">SEK - Comprehensive assessment and treatment program</p>
+                        <ul class="text-left text-warm-gray space-y-2">
+                            <li class="flex items-center">
+                                <span class="text-brass mr-2">✓</span>
+                                Initial comprehensive assessment
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-brass mr-2">✓</span>
+                                Custom treatment plan
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-brass mr-2">✓</span>
+                                Regular monitoring sessions
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-brass mr-2">✓</span>
+                                Parent education and support
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="text-center">
+                        <h4 class="text-2xl font-serif font-semibold text-forest mb-4">Adult Myofunctional Therapy</h4>
+                        <p class="text-4xl font-serif font-bold text-brass mb-2">35,000</p>
+                        <p class="text-warm-gray mb-6">SEK - Adult airway and sleep optimization</p>
+                        <ul class="text-left text-warm-gray space-y-2">
+                            <li class="flex items-center">
+                                <span class="text-brass mr-2">✓</span>
+                                Comprehensive airway assessment
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-brass mr-2">✓</span>
+                                Personalized therapy program
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-brass mr-2">✓</span>
+                                Ongoing support and monitoring
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-brass mr-2">✓</span>
+                                Progress tracking and adjustments
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-cream">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-serif font-bold text-forest mb-4">Ready to Breathe Better?</h3>
+                <p class="text-xl text-warm-gray">Take the first step toward better health and better sleep</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl border border-sage/20">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-2xl font-serif font-semibold text-forest mb-6">Contact Information</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <span class="text-brass mr-3">📍</span>
+                                <span class="text-warm-gray">Airway Clinic, Stockholm, Sweden</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-brass mr-3">📞</span>
+                                <span class="text-warm-gray">+46 8 123 45 678</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-brass mr-3">✉️</span>
+                                <span class="text-warm-gray">info@airwayclinic.se</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-serif font-semibold text-forest mb-6">Book Your Consultation</h4>
+                        <a href="https://airwayclinic.se" 
+                           class="bg-forest text-white px-8 py-3 rounded-full font-medium hover:bg-brass transition-colors block text-center">
+                            Schedule Now
+                        </a>
+                        <p class="text-sm text-warm-gray mt-4 text-center">
+                            Book directly through our website for the most convenient appointment times
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-forest text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-2xl font-serif font-bold mb-4">Airway Clinic</h2>
+                <p class="text-white/80 mb-6">Airway Dentistry & Sleep Optimization</p>
+                <p class="text-white/60 text-sm">
+                    Design sample by Cloud Hak • 
+                    <a href="https://airwayclinic.se" class="hover:text-white transition-colors">
+                        Visit our website
+                    </a>
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
